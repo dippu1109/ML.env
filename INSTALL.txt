@@ -1,0 +1,5 @@
+ML.env UI upgrade
+
+Replace app.py and ui.py in your existing repository. Copy .streamlit/config.toml into the .streamlit folder at the repository root (merge if you already have a config). Keep all algorithm files and requirements.txt. Use a recent Streamlit release supporting the theme options; check your existing dependency pin. Restart Streamlit: python -m streamlit run app.py.
+
+Python syntax and TOML parsing checked. Streamlit is not installed in the review environment, so the app has not been run. Existing model logic and known ML issues are unchanged. Radio controls retained for compatibility.
